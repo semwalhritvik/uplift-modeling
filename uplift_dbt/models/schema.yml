@@ -1,0 +1,32 @@
+version: 2
+
+models:
+  - name: stg_criteo
+    description: Staged Criteo uplift sample. `exposure` is excluded (post-treatment leakage).
+    columns:
+      - name: treatment
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [0, 1]
+      - name: conversion
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [0, 1]
+      - name: visit
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [0, 1]
+
+  - name: mart_experiment_metrics
+    description: Per-arm experiment metrics and lift versus control.
+    columns:
+      - name: treatment
+        data_tests:
+          - not_null
+          - unique

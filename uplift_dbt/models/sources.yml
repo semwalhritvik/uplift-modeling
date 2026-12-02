@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw
+    database: UPLIFT_DB
+    schema: RAW
+    tables:
+      - name: criteo_sample

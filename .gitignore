@@ -1,9 +1,14 @@
 .env
+.venv/
+.venv-dbt/
 *.parquet
 *.csv
 __pycache__/
-.venv/
 target/
 dbt_packages/
 logs/
+uplift_dbt/target/
+uplift_dbt/dbt_packages/
+uplift_dbt/logs/
 .DS_Store
+.user.yml
