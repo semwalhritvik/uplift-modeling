@@ -11,223 +11,259 @@
     "verbose": -1
   },
   "conversion": {
-    "auuc": 191.33066998249032,
-    "auuc_normalized_by_total_incremental": 0.22725214697754192,
+    "auuc": 240.89514436831934,
+    "auuc_normalized_by_total_incremental": 0.28612212960512495,
     "total_incremental_conversions": 841.9311875693675,
-    "top30_incremental_conversions": 621.0709003583136,
-    "top30_capture_share": 0.7376741823180686,
+    "top30_incremental_conversions": 673.4583543664814,
+    "top30_capture_share": 0.7998971463579315,
     "top30_random_baseline_share": 0.3,
     "deciles": [
       {
         "decile": 1,
         "n": 90000,
-        "n_treated": 77911,
-        "n_control": 12089,
-        "mean_predicted_uplift": 0.011592348165887454,
-        "rate_treated": 0.020228209110395193,
-        "rate_control": 0.013483331954669534,
-        "observed_uplift": 0.00674487715572566
+        "n_treated": 77759,
+        "n_control": 12241,
+        "mean_predicted_uplift": 0.012184972974050702,
+        "rate_treated": 0.0206921385305881,
+        "rate_control": 0.0136426762519402,
+        "observed_uplift": 0.007049462278647899
       },
       {
         "decile": 2,
         "n": 90000,
-        "n_treated": 76453,
-        "n_control": 13547,
-        "mean_predicted_uplift": 0.0005742238869608846,
-        "rate_treated": 0.0014387924607275058,
-        "rate_control": 0.001697792869269949,
-        "observed_uplift": -0.00025900040854244326
+        "n_treated": 76409,
+        "n_control": 13591,
+        "mean_predicted_uplift": 0.00045239493303295857,
+        "rate_treated": 0.0015574081587247577,
+        "rate_control": 0.00117724965050401,
+        "observed_uplift": 0.0003801585082207476
       },
       {
         "decile": 3,
         "n": 90000,
-        "n_treated": 76285,
-        "n_control": 13715,
-        "mean_predicted_uplift": 0.00012090670120866002,
-        "rate_treated": 0.0004850232680081274,
-        "rate_control": 0.00014582573824279985,
-        "observed_uplift": 0.0003391975297653276
+        "n_treated": 76212,
+        "n_control": 13788,
+        "mean_predicted_uplift": 0.00013409976403663487,
+        "rate_treated": 0.00035427491733585264,
+        "rate_control": 0.0002175805047867711,
+        "observed_uplift": 0.00013669441254908154
       },
       {
         "decile": 4,
         "n": 90000,
-        "n_treated": 76280,
-        "n_control": 13720,
-        "mean_predicted_uplift": 4.717300453649389e-05,
-        "rate_treated": 0.00018353434714210804,
-        "rate_control": 0.00021865889212827988,
-        "observed_uplift": -3.5124544986171844e-05
+        "n_treated": 76426,
+        "n_control": 13574,
+        "mean_predicted_uplift": 6.531464859036207e-05,
+        "rate_treated": 0.0002878601523041897,
+        "rate_control": 0.00022101075585678504,
+        "observed_uplift": 6.684939644740465e-05
       },
       {
         "decile": 5,
         "n": 90000,
-        "n_treated": 76363,
-        "n_control": 13637,
-        "mean_predicted_uplift": 2.4323334251858834e-05,
-        "rate_treated": 0.0001309534722313162,
-        "rate_control": 7.332991127080736e-05,
-        "observed_uplift": 5.762356096050884e-05
-      },
-      {
-        "decile": 6,
-        "n": 90000,
-        "n_treated": 76313,
-        "n_control": 13687,
-        "mean_predicted_uplift": 1.0044732105952917e-05,
-        "rate_treated": 0.00019655890870493888,
-        "rate_control": 0.0001461240593263681,
-        "observed_uplift": 5.0434849378570786e-05
-      },
-      {
-        "decile": 7,
-        "n": 90000,
-        "n_treated": 76467,
-        "n_control": 13533,
-        "mean_predicted_uplift": 7.177835464873425e-07,
-        "rate_treated": 7.846522029110597e-05,
-        "rate_control": 0.00014778689130274145,
-        "observed_uplift": -6.932167101163548e-05
-      },
-      {
-        "decile": 8,
-        "n": 90000,
-        "n_treated": 76468,
-        "n_control": 13532,
-        "mean_predicted_uplift": -1.100995135549209e-05,
-        "rate_treated": 6.538682847727154e-05,
+        "n_treated": 76360,
+        "n_control": 13640,
+        "mean_predicted_uplift": 2.024339113639868e-05,
+        "rate_treated": 0.00013095861707700367,
         "rate_control": 0.0,
-        "observed_uplift": 6.538682847727154e-05
-      },
-      {
-        "decile": 9,
-        "n": 90000,
-        "n_treated": 76049,
-        "n_control": 13951,
-        "mean_predicted_uplift": -4.502770943058513e-05,
-        "rate_treated": 0.0002366895028205499,
-        "rate_control": 7.167944950182782e-05,
-        "observed_uplift": 0.00016501005331872207
-      },
-      {
-        "decile": 10,
-        "n": 90000,
-        "n_treated": 76261,
-        "n_control": 13739,
-        "mean_predicted_uplift": -0.0026311669898665146,
-        "rate_treated": 0.006923591350755956,
-        "rate_control": 0.004658272072203217,
-        "observed_uplift": 0.002265319278552739
-      }
-    ]
-  },
-  "visit": {
-    "auuc": 2725.8343157562927,
-    "auuc_normalized_by_total_incremental": 0.3542159844501774,
-    "total_incremental_conversions": 7695.401775804665,
-    "top30_incremental_conversions": 6630.884541111904,
-    "top30_capture_share": 0.8616684007273355,
-    "top30_random_baseline_share": 0.3,
-    "deciles": [
-      {
-        "decile": 1,
-        "n": 90000,
-        "n_treated": 77891,
-        "n_control": 12109,
-        "mean_predicted_uplift": 0.06664278390308363,
-        "rate_treated": 0.2921261763233236,
-        "rate_control": 0.23338013048146006,
-        "observed_uplift": 0.05874604584186355
-      },
-      {
-        "decile": 2,
-        "n": 90000,
-        "n_treated": 76547,
-        "n_control": 13453,
-        "mean_predicted_uplift": 0.010998738134133615,
-        "rate_treated": 0.07757325564685749,
-        "rate_control": 0.07031888798037612,
-        "observed_uplift": 0.007254367666481368
-      },
-      {
-        "decile": 3,
-        "n": 90000,
-        "n_treated": 76206,
-        "n_control": 13794,
-        "mean_predicted_uplift": 0.00259403051192359,
-        "rate_treated": 0.018502480119675615,
-        "rate_control": 0.016891402058866172,
-        "observed_uplift": 0.0016110780608094427
-      },
-      {
-        "decile": 4,
-        "n": 90000,
-        "n_treated": 76382,
-        "n_control": 13618,
-        "mean_predicted_uplift": 0.001058061201702564,
-        "rate_treated": 0.007344662355005106,
-        "rate_control": 0.006535467763254516,
-        "observed_uplift": 0.0008091945917505904
-      },
-      {
-        "decile": 5,
-        "n": 90000,
-        "n_treated": 76240,
-        "n_control": 13760,
-        "mean_predicted_uplift": 0.0005634858307274538,
-        "rate_treated": 0.004289087093389297,
-        "rate_control": 0.003561046511627907,
-        "observed_uplift": 0.0007280405817613896
+        "observed_uplift": 0.00013095861707700367
       },
       {
         "decile": 6,
         "n": 90000,
         "n_treated": 76371,
         "n_control": 13629,
-        "mean_predicted_uplift": 0.00034166317761182203,
-        "rate_treated": 0.001689122834583808,
-        "rate_control": 0.001981069777679947,
-        "observed_uplift": -0.0002919469430961391
+        "mean_predicted_uplift": 1.9009045782680965e-06,
+        "rate_treated": 0.00011784577915700986,
+        "rate_control": 7.337295472888693e-05,
+        "observed_uplift": 4.447282442812293e-05
       },
       {
         "decile": 7,
         "n": 90000,
-        "n_treated": 76447,
-        "n_control": 13553,
-        "mean_predicted_uplift": 0.00022525697677478425,
-        "rate_treated": 0.0014258244273810613,
-        "rate_control": 0.0009591972257064857,
-        "observed_uplift": 0.00046662720167457564
+        "n_treated": 76404,
+        "n_control": 13596,
+        "mean_predicted_uplift": -7.798480637561947e-06,
+        "rate_treated": 3.9264959949740854e-05,
+        "rate_control": 7.355104442483083e-05,
+        "observed_uplift": -3.428608447508997e-05
       },
       {
         "decile": 8,
         "n": 90000,
-        "n_treated": 76225,
-        "n_control": 13775,
-        "mean_predicted_uplift": 0.00015236147104861746,
-        "rate_treated": 0.0013775008199409643,
-        "rate_control": 0.001016333938294011,
-        "observed_uplift": 0.00036116688164695336
+        "n_treated": 76313,
+        "n_control": 13687,
+        "mean_predicted_uplift": -1.4515879480863374e-05,
+        "rate_treated": 5.24157089879837e-05,
+        "rate_control": 7.306202966318405e-05,
+        "observed_uplift": -2.0646320675200348e-05
       },
       {
         "decile": 9,
         "n": 90000,
-        "n_treated": 76382,
-        "n_control": 13618,
-        "mean_predicted_uplift": -4.6552110374131754e-05,
-        "rate_treated": 0.004032363645885156,
-        "rate_control": 0.0032310177705977385,
-        "observed_uplift": 0.0008013458752874174
+        "n_treated": 76332,
+        "n_control": 13668,
+        "mean_predicted_uplift": -5.165309670387115e-05,
+        "rate_treated": 0.00027511397578997015,
+        "rate_control": 0.000292654375182909,
+        "observed_uplift": -1.754039939293883e-05
       },
       {
         "decile": 10,
         "n": 90000,
-        "n_treated": 76159,
-        "n_control": 13841,
-        "mean_predicted_uplift": -0.005772411065725809,
-        "rate_treated": 0.07124568337294344,
-        "rate_control": 0.06856441008597644,
-        "observed_uplift": 0.0026812732869670036
+        "n_treated": 76264,
+        "n_control": 13736,
+        "mean_predicted_uplift": -0.0031732683962377196,
+        "rate_treated": 0.00649061155984475,
+        "rate_control": 0.004732090856144438,
+        "observed_uplift": 0.001758520703700312
       }
     ]
+  },
+  "visit": {
+    "auuc": 2747.664784880222,
+    "auuc_normalized_by_total_incremental": 0.33334378720806607,
+    "total_incremental_conversions": 8242.735849056604,
+    "top30_incremental_conversions": 7071.714879699819,
+    "top30_capture_share": 0.8579329738571192,
+    "top30_random_baseline_share": 0.3,
+    "deciles": [
+      {
+        "decile": 1,
+        "n": 90000,
+        "n_treated": 77691,
+        "n_control": 12309,
+        "mean_predicted_uplift": 0.06578898020020672,
+        "rate_treated": 0.2836364572473002,
+        "rate_control": 0.2217076935575595,
+        "observed_uplift": 0.06192876368974068
+      },
+      {
+        "decile": 2,
+        "n": 90000,
+        "n_treated": 76614,
+        "n_control": 13386,
+        "mean_predicted_uplift": 0.009784279686664269,
+        "rate_treated": 0.07121413840812384,
+        "rate_control": 0.06043627670700732,
+        "observed_uplift": 0.010777861701116519
+      },
+      {
+        "decile": 3,
+        "n": 90000,
+        "n_treated": 76252,
+        "n_control": 13748,
+        "mean_predicted_uplift": 0.002217401928303544,
+        "rate_treated": 0.017520851912080995,
+        "rate_control": 0.01338376491125982,
+        "observed_uplift": 0.004137087000821174
+      },
+      {
+        "decile": 4,
+        "n": 90000,
+        "n_treated": 76305,
+        "n_control": 13695,
+        "mean_predicted_uplift": 0.000821310939217943,
+        "rate_treated": 0.006421597536203394,
+        "rate_control": 0.005914567360350493,
+        "observed_uplift": 0.0005070301758529011
+      },
+      {
+        "decile": 5,
+        "n": 90000,
+        "n_treated": 76389,
+        "n_control": 13611,
+        "mean_predicted_uplift": 0.00042227973433125814,
+        "rate_treated": 0.0034429040830486063,
+        "rate_control": 0.0033061494379545957,
+        "observed_uplift": 0.00013675464509401054
+      },
+      {
+        "decile": 6,
+        "n": 90000,
+        "n_treated": 76372,
+        "n_control": 13628,
+        "mean_predicted_uplift": 0.0002482645429731632,
+        "rate_treated": 0.0017938511496359924,
+        "rate_control": 0.0013941884355738185,
+        "observed_uplift": 0.0003996627140621738
+      },
+      {
+        "decile": 7,
+        "n": 90000,
+        "n_treated": 76418,
+        "n_control": 13582,
+        "mean_predicted_uplift": 0.00013951382210719842,
+        "rate_treated": 0.001426365515977911,
+        "rate_control": 0.0013989103224856427,
+        "observed_uplift": 2.745519349226823e-05
+      },
+      {
+        "decile": 8,
+        "n": 90000,
+        "n_treated": 76400,
+        "n_control": 13600,
+        "mean_predicted_uplift": 8.447078437894038e-05,
+        "rate_treated": 0.0009424083769633508,
+        "rate_control": 0.0004411764705882353,
+        "observed_uplift": 0.0005012319063751155
+      },
+      {
+        "decile": 9,
+        "n": 90000,
+        "n_treated": 76248,
+        "n_control": 13752,
+        "mean_predicted_uplift": -9.257317647673039e-05,
+        "rate_treated": 0.005311614730878187,
+        "rate_control": 0.004872018615474113,
+        "observed_uplift": 0.0004395961154040739
+      },
+      {
+        "decile": 10,
+        "n": 90000,
+        "n_treated": 76161,
+        "n_control": 13839,
+        "mean_predicted_uplift": -0.00735926647527655,
+        "rate_treated": 0.08929767203686927,
+        "rate_control": 0.08244815376833586,
+        "observed_uplift": 0.006849518268533403
+      }
+    ]
+  },
+  "conversion_seed_sensitivity": {
+    "runs": [
+      {
+        "seed": 0,
+        "auuc": 254.81087321593276,
+        "auuc_normalized": 0.3026504742644881,
+        "top30_capture_share": 0.8290405306525461
+      },
+      {
+        "seed": 1,
+        "auuc": 177.2708348690896,
+        "auuc_normalized": 0.21055264074593283,
+        "top30_capture_share": 0.7288957536354804
+      },
+      {
+        "seed": 2,
+        "auuc": 256.36646253379456,
+        "auuc_normalized": 0.3044981185147893,
+        "top30_capture_share": 0.8317294808294341
+      },
+      {
+        "seed": 3,
+        "auuc": 256.8820178673292,
+        "auuc_normalized": 0.305110467054844,
+        "top30_capture_share": 0.803153730406757
+      },
+      {
+        "seed": 4,
+        "auuc": 225.19215776419486,
+        "auuc_normalized": 0.2674709775442795,
+        "top30_capture_share": 0.7718742436427036
+      }
+    ],
+    "top30_capture_min": 0.7288957536354804,
+    "top30_capture_max": 0.8317294808294341
   }
 }

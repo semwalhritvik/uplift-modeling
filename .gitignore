@@ -12,3 +12,7 @@ uplift_dbt/dbt_packages/
 uplift_dbt/logs/
 .DS_Store
 .user.yml
+airflow.db
+airflow.cfg
+webserver_config.py
+airflow_home/

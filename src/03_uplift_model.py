@@ -72,7 +72,7 @@ def plot_qini(x, q, path):
     k = int(round(TOP_FRAC * (len(x) - 1)))
     ax.scatter([TOP_FRAC], [q[k]], color="#d1495b", zorder=3)
     ax.annotate(f"top 30%: {q[k] / total:.0%} of incremental\nconversions (random: 30%)",
-                (TOP_FRAC, q[k]), xytext=(0.40, total * 0.83), fontsize=9,
+                (TOP_FRAC, q[k]), xytext=(0.40, q[k] + 0.10 * total), fontsize=9,
                 arrowprops=dict(arrowstyle="-", color="#d1495b"))
     ax.set_xlabel("Fraction of test users targeted (ranked by predicted uplift)")
     ax.set_ylabel("Cumulative incremental conversions Q(k)")
@@ -85,12 +85,16 @@ def plot_qini(x, q, path):
     plt.close(fig)
 
 
+def split(df, seed):
+    strata = df.treatment.astype(int) * 2 + df.conversion.astype(int)
+    return train_test_split(df, test_size=0.30, stratify=strata, random_state=seed)
+
+
 def main() -> None:
     df = load_stg_criteo()
     X = df[FEATURES]
     assert "exposure" not in X.columns
-    strata = df.treatment.astype(int) * 2 + df.conversion.astype(int)
-    train, test = train_test_split(df, test_size=0.30, stratify=strata, random_state=42)
+    train, test = split(df, 42)
     print(f"train={len(train):,} (treated conv={int(train[train.treatment==1].conversion.sum())}, "
           f"control conv={int(train[train.treatment==0].conversion.sum())}) test={len(test):,}")
 
@@ -108,6 +112,18 @@ def main() -> None:
         print(dec.to_string(index=False, float_format=lambda v: f"{v:.5f}"))
         if outcome == "conversion":
             plot_qini(x, q, ASSETS / "qini_curve.png")
+    # Sensitivity of the conversion headline numbers to the choice of split seed (42 is the headline).
+    sens = []
+    for seed in (0, 1, 2, 3, 4):
+        tr, te = split(df, seed)
+        sc = t_learner_uplift(tr, te, "conversion")
+        _, _, m = uplift_metrics(te["conversion"].to_numpy(dtype=float), te["treatment"].to_numpy(dtype=float), sc)
+        sens.append({"seed": seed, "auuc": m["auuc"], "auuc_normalized": m["auuc_normalized_by_total_incremental"],
+                     "top30_capture_share": m["top30_capture_share"]})
+    caps = [r["top30_capture_share"] for r in sens]
+    out["conversion_seed_sensitivity"] = {"runs": sens, "top30_capture_min": min(caps), "top30_capture_max": max(caps)}
+    print(f"\nconversion top-30% capture across split seeds {[r['seed'] for r in sens]}: "
+          f"{[f'{c:.1%}' for c in caps]}")
     (RESULTS / "uplift_metrics.json").write_text(json.dumps(out, indent=2, default=float))
 
 

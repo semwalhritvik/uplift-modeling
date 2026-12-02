@@ -48,8 +48,14 @@ def pull_stg_criteo() -> pd.DataFrame:
     return df
 
 
+def _canonical_order(df: pd.DataFrame) -> pd.DataFrame:
+    """Snowflake returns rows in arbitrary order and the table has no id column, so sort on every
+    column. Without this, row-order-dependent steps (train/test split) change between pulls."""
+    return df.sort_values(FEATURES + ["treatment", "conversion", "visit"], kind="stable").reset_index(drop=True)
+
+
 def load_stg_criteo(refresh: bool = False) -> pd.DataFrame:
-    """Return STG_CRITEO, from the local cache when available (refresh=True re-pulls)."""
+    """Return STG_CRITEO in canonical row order, from the local cache when available."""
     if CACHE.exists() and not refresh:
         df = pd.read_parquet(CACHE)
     else:
@@ -57,4 +63,4 @@ def load_stg_criteo(refresh: bool = False) -> pd.DataFrame:
         CACHE.parent.mkdir(parents=True, exist_ok=True)
         df.to_parquet(CACHE, index=False)
     assert "exposure" not in df.columns
-    return df
+    return _canonical_order(df)
